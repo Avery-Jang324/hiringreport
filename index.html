@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>공무원 인사교류 · 채용제도 개선 입법예고 안내</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F6F7FA;
+    --paper: #FFFFFF;
+    --ink: #1B2440;
+    --ink-soft: #4A5270;
+    --line: #DBDFE8;
+    --blue: #2C4870;
+    --blue-deep: #16233D;
+    --gold: #B8863B;
+    --gold-soft: #F3E7D2;
+    --teal: #3E6E62;
+    --teal-soft: #E2EEE9;
+  }
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Pretendard', -apple-system, sans-serif;
+    line-height: 1.7;
+  }
+  ::selection{ background: var(--gold-soft); color: var(--blue-deep); }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size: 13px; font-weight:600; letter-spacing:.08em;
+    color: var(--blue);
+    text-transform:uppercase;
+  }
+  .eyebrow::before{
+    content:""; width:18px; height:2px; background: var(--gold);
+    display:inline-block;
+  }
+
+  header.hero{
+    position:relative;
+    background: linear-gradient(180deg, var(--blue-deep) 0%, var(--blue) 100%);
+    color: #F4F6FB;
+    padding: 64px 24px 92px;
+    overflow:hidden;
+  }
+  header.hero .wrap{
+    max-width: 880px; margin: 0 auto; position:relative; z-index:2;
+  }
+  header.hero .eyebrow{ color:#CFE0F5; }
+  header.hero .eyebrow::before{ background: var(--gold); }
+  h1{
+    font-family:'Noto Serif KR', serif;
+    font-weight: 900;
+    font-size: clamp(28px, 4.4vw, 46px);
+    line-height:1.35;
+    margin: 18px 0 14px;
+    letter-spacing: -0.01em;
+  }
+  .lede{
+    font-size: 16px;
+    color:#D6DFEE;
+    max-width: 640px;
+    margin:0 0 28px;
+  }
+  .meta-row{
+    display:flex; flex-wrap:wrap; gap:10px 22px;
+    font-size: 13px; color:#B9C7DE;
+    border-top: 1px solid rgba(255,255,255,.18);
+    padding-top: 18px;
+    margin-top: 10px;
+  }
+  .meta-row b{ color:#F4F6FB; font-weight:600; }
+
+  /* bridge signature graphic */
+  .bridge-svg{
+    position:absolute; right: -40px; bottom:-10px; width: 480px; max-width: 55vw;
+    opacity: 0.9; z-index:1;
+  }
+  @media (max-width: 640px){ .bridge-svg{ display:none; } }
+
+  main{ max-width: 880px; margin: -52px auto 0; padding: 0 24px 80px; position:relative; z-index:3; }
+
+  .summary-card{
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px 30px;
+    box-shadow: 0 18px 40px -22px rgba(22,35,61,.35);
+  }
+  .summary-card h2{
+    font-family:'Noto Serif KR', serif;
+    font-size: 18px; margin:0 0 14px; color: var(--blue-deep);
+  }
+  .summary-card ul{ margin:0; padding-left: 20px; }
+  .summary-card li{ margin-bottom: 8px; color: var(--ink-soft); font-size:15px; }
+  .summary-card li::marker{ color: var(--gold); }
+
+  section.track{
+    margin-top: 56px;
+  }
+  .track-head{
+    display:flex; align-items:baseline; gap:14px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--line);
+  }
+  .track-tag{
+    font-family:'Noto Serif KR', serif;
+    font-weight:700;
+    font-size: 13px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    white-space:nowrap;
+  }
+  #track-incentive .track-tag{ background: var(--gold-soft); color:#7A5A22; }
+  #track-recruit .track-tag{ background: var(--teal-soft); color: var(--teal); }
+  .track-head h2{
+    font-family:'Noto Serif KR', serif;
+    font-size: clamp(21px, 3vw, 27px);
+    margin:0; color: var(--blue-deep);
+  }
+  .track-sub{ color: var(--ink-soft); font-size: 14.5px; margin: 0 0 24px; max-width: 620px; }
+
+  .item{
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--blue);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 14px;
+  }
+  #track-recruit .item{ border-left-color: var(--teal); }
+  .item h3{
+    font-size: 15.5px; margin: 0 0 6px; color: var(--ink);
+    font-weight:700;
+  }
+  .item p{ margin:0; color: var(--ink-soft); font-size: 14.5px; }
+
+  .quote-block{
+    margin: 60px 0 56px;
+    background: var(--blue-deep);
+    color: #EDF1F9;
+    border-radius: 16px;
+    padding: 40px 34px;
+    position:relative;
+  }
+  .quote-block .eyebrow{ color:#9FB6D6; margin-bottom: 14px; }
+  .quote-block .eyebrow::before{ background: var(--gold); }
+  blockquote{
+    margin: 0;
+    font-family:'Noto Serif KR', serif;
+    font-size: clamp(17px, 2.3vw, 21px);
+    line-height: 1.65;
+    font-weight: 500;
+  }
+  blockquote::before{ content:"“"; color: var(--gold); font-size: 1.3em; }
+  blockquote::after{ content:"”"; color: var(--gold); font-size: 1.3em; }
+  .quote-cite{
+    display:block; margin-top: 18px; font-size: 13.5px; color:#9FB6D6;
+    font-family:'Pretendard', sans-serif;
+  }
+
+  .timeline{
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 30px;
+    margin-bottom: 56px;
+  }
+  .timeline h2{
+    font-family:'Noto Serif KR', serif;
+    font-size: 17px; margin: 0 0 16px; color: var(--blue-deep);
+  }
+  .timeline ol{ margin:0; padding-left: 20px; color: var(--ink-soft); font-size: 14.5px; }
+  .timeline li{ margin-bottom: 8px; }
+  .timeline li b{ color: var(--ink); }
+
+  footer{
+    max-width: 880px; margin: 0 auto; padding: 0 24px 60px;
+    color: var(--ink-soft); font-size: 13px;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+
+  @media (max-width: 640px){
+    header.hero{ padding: 48px 20px 70px; }
+    main{ margin-top: -40px; }
+    .summary-card, .track-head, .quote-block, .timeline{ padding-left: 20px; padding-right: 20px; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="bridge-svg" viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M 20 210 Q 210 60 400 210" fill="none" stroke="#5C7CA6" stroke-width="2" opacity="0.55"/>
+    <path d="M 20 230 Q 210 100 400 230" fill="none" stroke="#B8863B" stroke-width="2.5" opacity="0.7"/>
+    <circle cx="20" cy="210" r="7" fill="#CFE0F5"/>
+    <circle cx="400" cy="210" r="7" fill="#CFE0F5"/>
+    <circle cx="210" cy="65" r="9" fill="#B8863B"/>
+    <text x="20" y="245" fill="#B9C7DE" font-size="12" font-family="Pretendard, sans-serif">지방정부</text>
+    <text x="358" y="245" fill="#B9C7DE" font-size="12" font-family="Pretendard, sans-serif">민간기업</text>
+    <text x="180" y="45" fill="#F3E7D2" font-size="12" font-family="Pretendard, sans-serif">핵심 인사교류</text>
+  </svg>
+  <div class="wrap">
+    <span class="eyebrow">행정안전부 입법예고</span>
+    <h1>공무원 인사교류 활성화 및 채용제도 개선 입법예고</h1>
+    <p class="lede">
+      중앙부처·지방정부·민간기업 간 벽을 허무는 '프로젝트 기반 인사교류'를 활성화하기 위해,
+      교류 참여자에게 실질적인 인사 혜택을 주고 채용시험 제도를 개선하는
+      「지방공무원 임용령」·「지방공무원 평정규칙」 개정안이 입법예고됩니다.
+    </p>
+    <div class="meta-row">
+      <span><b>입법예고 기간</b> 2026. 5. 11.(월) ~ 6. 10.(화)</span>
+      <span><b>담당</b> 지방인사제도과 김정민 (044-205-3347)</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="summary-card">
+    <h2>한눈에 보는 핵심 내용</h2>
+    <ul>
+      <li>핵심 인사교류 직위·민간기업 전담공무원 대상 승진 소요 연수 최대 1년 단축</li>
+      <li>1년 이상 우수 근무자에게 특별승진 부여, 근무성적 '우' 이상·성과급 'A' 이상 의무 보장</li>
+      <li>2027년부터 8급 공채 한국사 과목을 '한국사능력검정시험(3급 이상)'으로 대체</li>
+    </ul>
+  </div>
+
+  <section class="track" id="track-incentive">
+    <div class="track-head">
+      <span class="track-tag">인사 인센티브</span>
+      <h2>파격적인 승진·평가 인센티브</h2>
+    </div>
+    <p class="track-sub">국책사업이나 지역 현안 대응을 위한 '핵심 인사교류' 직위와 지역 투자 유치를 전담하는 '민간기업 전담공무원'에게 주어지는 보상 체계입니다.</p>
+    <ul style="list-style:none; padding:0; margin:0;">
+      <li class="item">
+        <h3>승진 소요 연수 단축</h3>
+        <p>핵심 인사교류 직위 또는 민간기업 전담공무원으로 근무하면, 해당 교류 기간의 절반을 최대 1년 범위 내에서 승진 소요 연수에서 감면합니다.</p>
+      </li>
+      <li class="item">
+        <h3>특별승진 기회 부여</h3>
+        <p>해당 직위에서 1년 이상 근무하며 우수한 성과를 낸 공무원에게는 특별승진의 기회가 주어집니다.</p>
+      </li>
+      <li class="item">
+        <h3>대우공무원 혜택 확대</h3>
+        <p>기존 인사교류자에게만 적용되던 '대우공무원 산정 시 교류 기간 경력 100% 단축' 혜택을 민간기업 전담공무원에게도 동일하게 확대 적용합니다.</p>
+      </li>
+      <li class="item">
+        <h3>평가·성과급 보장</h3>
+        <p>인사교류자는 일반 공무원과 평정 단위를 분리해 근무성적평정 최소 '우' 등급, 성과급 최소 'A' 등급을 의무 보장받으며, 최상위 등급 우수 성과자에게는 특별성과가산금도 지급할 수 있습니다.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="track" id="track-recruit">
+    <div class="track-head">
+      <span class="track-tag">채용제도 개선</span>
+      <h2>수험생 부담 완화 및 우수 인재 채용 확대</h2>
+    </div>
+    <p class="track-sub">지방공무원 공채 및 경력경쟁 채용 제도를 시대 흐름에 맞게 개선하는 내용입니다.</p>
+    <ol style="list-style:none; padding:0; margin:0;">
+      <li class="item">
+        <h3>8급 한국사 과목 대체</h3>
+        <p>수험생의 부담을 덜고 채용시험 간 호환성을 높이기 위해, 2027년부터 8급 공채 한국사 과목을 9급과 동일하게 '한국사능력검정시험(3급 이상)'으로 대체합니다.</p>
+      </li>
+      <li class="item">
+        <h3>경력 단축 및 직급 확대</h3>
+        <p>최신 경력 반영이 중요한 특정 분야 경채시험은 필요 경력을 1년 범위 내에서 단축할 수 있는 근거를 마련하고, 우수 인재 추천채용제 대상 직급을 8급 이하에서 7급까지 확대합니다.</p>
+      </li>
+      <li class="item">
+        <h3>취약 청년 공직 진출 지원</h3>
+        <p>9급 공채 저소득층 구분모집 대상에 '자립준비청년'과 '보호기간 연장청년'을 신규 추가하고, 기초생활수급자·한부모가족 지원 대상자의 자격 유지 기간을 2년에서 1년으로 완화합니다.</p>
+      </li>
+    </ol>
+  </section>
+
+  <div class="quote-block">
+    <span class="eyebrow">장관 발언</span>
+    <blockquote>
+      이번 조치는 프로젝트 기반 인사교류를 통해 대규모 국책사업 등에 참여하는 공무원에게 파격적인 인센티브를 부여해 보다 성공적인 사업 추진을 돕기 위한 것이며,
+      앞으로도 공직사회의 개방성을 확대하고 활력을 제고할 수 있도록 지방인사제도를 적극적으로 개선해 나가겠습니다.
+    </blockquote>
+    <span class="quote-cite">윤호중 행정안전부 장관</span>
+  </div>
+
+  <div class="timeline">
+    <h2>시행 일정</h2>
+    <ol>
+      <li><b>2026. 5. 11.(월) ~ 6. 10.(화)</b> — 입법예고 (행안부 누리집·대한민국 전자관보를 통해 의견 제출 가능)</li>
+      <li><b>예고 종료 후</b> — 규제심사·법제처 심사</li>
+      <li><b>2026년 하반기</b> — 공포·시행 예정</li>
+    </ol>
+  </div>
+</main>
+
+<footer>
+  본 페이지는 행정안전부 보도자료(공무원 인사교류 활성화 및 채용제도 개선 입법예고)를 시민이 이해하기 쉽도록 재구성한 자료입니다.
+  담당 : 지방인사제도과 김정민 (044-205-3347)
+</footer>
+
+</body>
+</html>
